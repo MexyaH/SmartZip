@@ -1,0 +1,5 @@
+/build/
+/dist/
+/installer_output/
+config.bat
+node_modules
